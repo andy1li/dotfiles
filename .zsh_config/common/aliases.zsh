@@ -31,6 +31,8 @@ alias grs='g reset --soft'
 alias grst='g restore --staged'
 alias gs="g status -s"
 
+alias k=kubectl
+
 alias rl="readlink"
 
 alias t="tmux"
