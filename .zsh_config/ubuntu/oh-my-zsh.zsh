@@ -18,7 +18,7 @@ DISABLE_UNTRACKED_FILES_DIRTY="true"
 source $ZSH/oh-my-zsh.sh
 
 # exa
-alias ls="exa"
+alias ls="eza"
 alias l="ls -lah"
 
 # p10k
