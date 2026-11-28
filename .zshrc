@@ -9,5 +9,7 @@ elif [  -n "$(uname -a | grep -i Ubuntu)" ]; then
     source ~/.zsh_config/ubuntu/rc.zsh
 fi
 
+source ~/.zsh_config/common/oh-my-zsh.zsh
+
 # Figxit
 eval "$('/Applications/Figxit.app/Contents/MacOS/figxit-engine' init zsh)"
