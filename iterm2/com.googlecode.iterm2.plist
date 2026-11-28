@@ -2124,7 +2124,7 @@
 	<false/>
 	<key>GlobalKeyMap</key>
 	<dict>
-		<key>0x54-0x120000-0x11</key>
+		<key>0x54-0x120000-0x11-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>44</integer>
@@ -2137,7 +2137,7 @@
 			<key>Version</key>
 			<integer>2</integer>
 		</dict>
-		<key>0x6c-0x100000-0x25</key>
+		<key>0x6c-0x100000-0x25-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>12</integer>
@@ -2234,7 +2234,7 @@
 	<key>LeftOption</key>
 	<integer>2</integer>
 	<key>LeftTabBarWidth</key>
-	<real>183</real>
+	<real>114</real>
 	<key>MiddleClickClosesTab</key>
 	<false/>
 	<key>MinimalTabStyleOutlineStrength</key>

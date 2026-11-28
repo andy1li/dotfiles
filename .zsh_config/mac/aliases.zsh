@@ -10,6 +10,8 @@ alias dt="~/Desktop"
 
 alias ip="curl ipinfo.io/json"
 
+alias k=kubectl
+
 alias ldmac="ld -lSystem -syslibroot `xcrun -sdk macosx --show-sdk-path`"
 
 alias o="open"
