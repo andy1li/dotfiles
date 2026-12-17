@@ -43,6 +43,9 @@ Plug 'tpope/vim-sensible'
 Plug 'sheerun/vim-polyglot'
 Plug 'vim-airline/vim-airline'
 Plug 'vim-airline/vim-airline-themes'
+if has('unix') && !has('macunix')
+  Plug '42paris/42header'
+endif
 call plug#end() 
 
 "Theme"
@@ -59,3 +62,18 @@ let g:airline_theme = 'everforest'
 let g:airline_powerline_fonts = 1
 
 colorscheme everforest
+
+if has('unix') && !has('macunix')
+  let mapleader = " "
+  let g:user42 = 'cli'
+  let g:mail42 = 'cli@student.42tokyo.jp'
+  let g:c_syntax_for_h = 1
+
+  nnoremap <leader>h :Stdheader<CR>
+
+  augroup ft42_c
+    autocmd!
+    autocmd FileType c setlocal noexpandtab tabstop=4 shiftwidth=4 colorcolumn=81
+    autocmd FileType c match ErrorMsg /\s\+$/
+  augroup END
+endif
