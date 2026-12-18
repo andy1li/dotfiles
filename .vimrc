@@ -4,8 +4,9 @@ imap kj <Esc>
 nnoremap tt :tabedit<Space>
 nnoremap H  gT
 nnoremap L  gt
-nnoremap oo o<Esc>k
-nnoremap OO O<Esc>j
+
+let mapleader = " "
+nnoremap <leader>w :w<CR>
 
 set whichwrap+=h,l,<,>,[,]
 set backspace=2
@@ -19,11 +20,6 @@ set smartcase
 
 "relativenumber"
 set number relativenumber
-augroup numbertoggle
-    autocmd!
-    autocmd BufEnter,FocusGained,InsertLeave * set relativenumber
-    autocmd BufLeave,FocusLost,InsertEnter   * set norelativenumber
-augroup END
 autocmd InsertEnter,InsertLeave * set cul!
 
 "Cursor shape"
@@ -64,16 +60,17 @@ let g:airline_powerline_fonts = 1
 colorscheme everforest
 
 if has('unix') && !has('macunix')
-  let mapleader = " "
-  let g:user42 = 'cli'
-  let g:mail42 = 'cli@student.42tokyo.jp'
+  let g:user42 = 'cli42'
+  let g:mail42 = 'cli42@student.42tokyo.jp'
   let g:c_syntax_for_h = 1
 
   nnoremap <leader>h :Stdheader<CR>
 
   augroup ft42_c
     autocmd!
-    autocmd FileType c setlocal noexpandtab tabstop=4 shiftwidth=4 colorcolumn=81
-    autocmd FileType c match ErrorMsg /\s\+$/
+    highlight TrailingWS ctermbg=red guibg=#e67e80
+    autocmd BufEnter,WinEnter * match none
+    autocmd BufEnter,WinEnter *.c,*.h match TrailingWS /\s\+$/
+    autocmd FileType c setlocal noexpandtab tabstop=4 shiftwidth=4 colorcolumn=81 list
   augroup END
 endif
