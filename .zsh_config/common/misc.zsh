@@ -3,10 +3,10 @@ export BAT_THEME="zenburn"
 export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 
-export TERM=xterm-256color
-
-export LESS=" -R -X "
+export LESS=" -R -X -i"
 [[ -f ~/.LESS_TERMCAP ]] && source ~/.LESS_TERMCAP
+
+export TERM=xterm-256color
 
 preexec() {
   [[ -n "$TMUX" ]] || return
