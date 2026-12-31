@@ -4,6 +4,8 @@ imap kj <Esc>
 nnoremap tt :tabedit<Space>
 nnoremap H  gT
 nnoremap L  gt
+inoremap <Esc>b <C-o>b
+inoremap <Esc>f <C-o>w
 
 let mapleader = " "
 nnoremap <leader>w :w<CR>
